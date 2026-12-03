@@ -11,7 +11,7 @@
 
 - Tener un Camaro Zl1
 
-![Camaro](IMAGES/image.png)
+![Camaro](IMAGES/imagecam.png)
 
 - Formarme Profesionalmente
 
