@@ -7,15 +7,15 @@
 
 - Tener una casa propia 
 
-![Casa](image-1.png)
+![Casa](IMAGES/image-1.png)
 
 - Tener un Camaro Zl1
 
-![Camaro](image.png)
+![Camaro](IMAGES/image.png)
 
 - Formarme Profesionalmente
 
-![Graduarme](image-2.png)
+![Graduarme](IMAGES/image-2.png)
 
 - Tener una familia 
 
@@ -23,6 +23,6 @@
 
 - Tener una **PC GAMER**
 
-![PC](image-5.png)
+![PC](IMAGES/image-5.png)
 ## Esta es mi vicion a futuro y espero que se cumpla
 # Gracias
